@@ -1,0 +1,6 @@
+{
+  "name": "Prank Call Simulator",
+  "description": "Authentic full-screen prank call simulator in Jetpack Compose featuring funny local soundboards, delayed timer calling launchers, customized character profile designer, and smart dialogue responses via Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
